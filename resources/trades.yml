@@ -1,0 +1,20 @@
+# Made by CodeCorner - https://codecorner.codes
+# Platform to sell MC plugins and others things 
+# Actively looking for developers to publish their work
+
+
+# Configuration des trades par défaut
+# Format: trades.yml contient les templates de trades réutilisables
+# Les trades spécifiques à chaque NPC sont dans npcs.yml
+
+templates:
+  # Exemple de template
+  example:
+    give:
+      item: "minecraft:diamond"
+      amount: 1
+    receive:
+      item: "minecraft:emerald"
+      amount: 5
+    price: 0  # Prix en argent (0 = gratuit)
+

@@ -1,0 +1,85 @@
+# Made by CodeCorner - https://codecorner.codes
+# Platform to sell MC plugins and others things 
+# Actively looking for developers to publish their work
+
+
+# Configuration TradeNPC
+# ======================
+
+# Messages
+messages:
+  prefix: "§6[TradeNPC] §f"
+  no_permission: "Vous n'avez pas la permission d'utiliser cette commande."
+  player_only: "Cette commande est uniquement disponible en jeu."
+  player_not_found: "Joueur introuvable: {player}"
+  
+  # Messages de trading
+  trade_success: "Échange réussi !"
+  trade_failed: "Échange échoué."
+  trade_not_enough_items: "Vous n'avez pas assez d'items pour cet échange."
+  trade_not_enough_money: "Vous n'avez pas assez d'argent. Il vous manque ${amount}"
+  trade_inventory_full: "Votre inventaire est plein !"
+  trade_cancelled: "Échange annulé."
+  trade_npc_not_found: "NPC de trading introuvable."
+  trade_not_available: "Ce trade n'est pas disponible."
+  
+  # Messages admin
+  admin_no_permission: "Vous n'avez pas la permission d'utiliser cette commande."
+  admin_help_title: "=== TradeNPC Admin ==="
+  admin_help_create: "/tradenpcadmin create <nom> - Créer un NPC de trading"
+  admin_help_delete: "/tradenpcadmin delete <nom> - Supprimer un NPC"
+  admin_help_addtrade: "/tradenpcadmin addtrade <npc> <give_item> <give_amount> <receive_item> <receive_amount> [price] - Ajouter un trade"
+  admin_help_removetrade: "/tradenpcadmin removetrade <npc> <trade_id> - Supprimer un trade"
+  admin_help_list: "/tradenpcadmin list [npc] - Lister les NPCs ou les trades d'un NPC"
+  admin_help_reload: "/tradenpcadmin reload - Recharger la configuration"
+  admin_help_setname: "/tradenpcadmin setname <npc> <nom> - Changer le nom d'un NPC"
+  admin_npc_created: "NPC '{npc}' créé avec succès !"
+  admin_npc_deleted: "NPC '{npc}' supprimé avec succès !"
+  admin_npc_not_found: "NPC introuvable: {npc}"
+  admin_npc_exists: "Un NPC avec ce nom existe déjà: {npc}"
+  admin_trade_added: "Trade ajouté avec succès ! ID: {id}"
+  admin_trade_removed: "Trade supprimé avec succès !"
+  admin_trade_not_found: "Trade introuvable: {id}"
+  admin_reload: "Configuration rechargée avec succès"
+  admin_name_set: "Nom du NPC défini sur: {name}"
+
+# Configuration générale
+settings:
+  # Distance maximale pour interagir avec un NPC (en blocs)
+  interaction_distance: 5.0
+  # Cooldown entre les trades (en secondes)
+  trade_cooldown: 1
+  # Afficher des particules lors d'un trade réussi
+  show_particles: true
+  # Son à jouer lors d'un trade réussi
+  trade_sound: "random.levelup"
+
+# Interface - Personnalisation complète de l'UI
+ui:
+  # Menu principal de sélection des trades
+  menu:
+    title: "§6{npcname}"
+    content: "§7Vous allez faire un échange avec §e{npcname}§7.\n\n"
+    button_trade: "§eTrade x{trade_number}\n§jDonner: §e{give_item} x{give_amount}\n§aRecevoir: §f{receive_item} x{receive_amount}{price_line}"
+    button_back: "§cRetour"
+    price_line: "\n§6Prix: §e${price}"
+    no_trades_message: "Aucun trade disponible."
+  
+  # Menu de confirmation
+  confirm:
+    title: "§6Confirmer l'échange"
+    content: "§7Details de l'échange:\n§jDonner:\n§f  {give_item} x{give_amount}\n§aRecevoir:\n§f  {receive_item} x{receive_amount}{price_section}\n\n§7Voulez-vous confirmer?"
+    button_confirm: "§aConfirmer\n§7Valider l'échange"
+    button_cancel: "§cRetour"
+    price_section: "\n§6Prix:\n§e  ${price}"
+  
+  # Placeholders disponibles:
+  # {npcname} - Nom du NPC
+  # {npcid} - ID du NPC
+  # {give_item} - Nom de l'item à donner
+  # {give_amount} - Quantité à donner
+  # {receive_item} - Nom de l'item à recevoir
+  # {receive_amount} - Quantité à recevoir
+  # {price} - Prix du trade (formaté avec 2 décimales)
+  # {trade_number} - Numéro du trade (1, 2, 3...)
+

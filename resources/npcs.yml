@@ -1,0 +1,22 @@
+# Made by CodeCorner - https://codecorner.codes
+# Platform to sell MC plugins and others things 
+# Actively looking for developers to publish their work
+
+
+# Configuration des NPCs de trading
+# Format: Chaque NPC a un nom unique et une liste de trades
+
+npcs: {}
+  # Exemple:
+  # merchant1:
+  #   name: "§6Marchand"
+  #   trades:
+  #     - id: 1
+  #       give:
+  #         item: "minecraft:diamond"
+  #         amount: 1
+  #       receive:
+  #         item: "minecraft:emerald"
+  #         amount: 5
+  #       price: 0
+

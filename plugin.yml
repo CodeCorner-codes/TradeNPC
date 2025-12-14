@@ -1,0 +1,22 @@
+name: TradeNPC
+author: CodeCorner | Luuuccasss
+api: 5.0.0
+version: 1.0.0
+main: TradeNPC\TradeNPC
+description: Système de trading complet avec NPCs - Personnalisable facilement en jeu
+website: https://codecorner.codes/
+
+permissions:
+  tradenpc.use:
+    description: Utiliser le système de trading
+    default: true
+  tradenpc.admin:
+    description: Permissions admin pour gérer les trades
+    default: op
+  tradenpc.create:
+    description: Créer des NPCs de trading
+    default: op
+  tradenpc.edit:
+    description: Modifier les trades existants
+    default: op
+
